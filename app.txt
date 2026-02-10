@@ -1,3 +1,4 @@
 zendrix product v1
 login feature added
 payment feature added
+bug fix release feb
